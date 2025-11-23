@@ -1,0 +1,37 @@
+name: music_app
+description: "A new Flutter project."
+publish_to: 'none' 
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  get: ^4.6.6
+  hive: ^2.2.3
+  firebase_core: ^2.27.0
+  firebase_auth: ^4.17.8
+  cupertino_icons: ^1.0.8
+
+  # --- Player packages from last step ---
+  just_audio: ^0.9.36
+  rxdart: ^0.27.7
+  google_sign_in: ^6.2.5
+
+  # Firebase packages
+  cloud_firestore: ^4.15.8
+  firebase_storage: ^11.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/music/
+    - assets/images/
