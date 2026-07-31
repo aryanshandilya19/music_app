@@ -29,8 +29,9 @@ class PlayerPage extends GetView<PlayerController> {
         centerTitle: true,
         actions: [
           Obx(() {
-            if (controller.currentSong.value == null)
+            if (controller.currentSong.value == null) {
               return const SizedBox.shrink();
+            }
             final isFavorite = controller.favoriteSongIds.contains(
               controller.currentSong.value!.id,
             );

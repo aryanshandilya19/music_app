@@ -7,7 +7,7 @@ import 'package:music_app/features/auth/view/widgets/custom_field.dart';
 import 'package:music_app/routes/app_pages.dart';
 
 class SignupPage extends GetView<SignupController> {
-  const SignupPage({Key? key}) : super(key: key);
+  const SignupPage({super.key});
 
   @override
   Widget build(BuildContext context) {

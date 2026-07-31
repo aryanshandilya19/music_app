@@ -50,10 +50,11 @@ class PlayerController extends GetxController {
   Future<void> playSong(MusicModel song) async {
     try {
       if (currentSong.value?.id == song.id) {
-        if (isPlaying.value)
+        if (isPlaying.value) {
           pause();
-        else
+        } else {
           play();
+        }
         return;
       }
       currentSong.value = song;

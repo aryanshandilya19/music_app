@@ -7,7 +7,7 @@ import 'package:music_app/features/auth/view/widgets/custom_field.dart';
 import 'package:music_app/routes/app_pages.dart';
 
 class LoginPage extends GetView<LoginController> {
-  const LoginPage({Key? key}) : super(key: key);
+  const LoginPage({super.key});
 
   @override
   Widget build(BuildContext context) {
